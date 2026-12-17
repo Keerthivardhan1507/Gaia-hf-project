@@ -1,0 +1,6 @@
+gradio==6.33.1
+requests==2.34.2
+ddgs==9.16.1
+openpyxl==3.1.5
+python-dotenv==1.2.4
+huggingface-hub==1.30.0
